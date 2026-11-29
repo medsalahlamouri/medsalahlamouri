@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/medsalahlamouri">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Final-year+IT+student+%E2%80%94+Networks+%26+IT+Services;Cybersecurity+%C2%B7+AI+%C2%B7+Big+Data+%C2%B7+Cloud;Building+real-time+security+monitoring+pipelines;Securing+AI+agents+and+MCP+servers" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Cybersecurity+%7C+Artificial+Intelligence+%7C+Cloud;Building+real-time+security+monitoring+pipelines;Securing+AI+agents+and+MCP+servers" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -22,8 +22,7 @@
 
 ```yaml
 name:       Mohamed Salah Lamouri
-role:       Final-year IT student — Networks & IT Services (RSI)
-school:     ISET Nabeul, Tunisia  (2024 – 2027)
+title:      Cybersecurity | Artificial Intelligence | Cloud
 focus:      [Cybersecurity, AI / Machine Learning, Big Data, Cloud, Networking]
 building:   SIEM pipelines · AI-agent security tools · containerized infrastructures
 languages:  [Arabic (native), English, French, German (basic)]
