@@ -10,10 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamedsalahlamouri"><img src="https://img.shields.io/badge/LinkedIn-0d1b2a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:medsalah.laamouri@gmail.com"><img src="https://img.shields.io/badge/Email-0d1b2a?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Nabeul%2C%20Tunisia-0d1b2a?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open%20to-End--of--Studies%20Internship-00b4d8?style=flat-square&labelColor=0d1b2a" alt="Open to internship"/>
+  <a href="https://www.linkedin.com/in/mohamedsalahlamouri"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:medsalah.laamouri@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-End--of--Studies%20Internship-00b4d8?style=flat&labelColor=2d333b" alt="Open to an end-of-studies internship"/>
+  &nbsp;<sub>📍 Nabeul, Tunisia</sub>
 </p>
 
 ---
@@ -52,38 +55,24 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
     <td width="50%" valign="top">
       <h3>🛰️ <a href="https://github.com/medsalahlamouri/Real-Time-SIEM-Pipeline">Real-Time SIEM Pipeline</a></h3>
       <p>Real-time intrusion detection: logs collected from a Linux server, streamed through Kafka, analysed by Spark Structured Streaming detection rules, stored in Cassandra and visualised in Kibana.</p>
-      <img src="https://img.shields.io/badge/Kafka-0d1b2a?style=flat-square&logo=apachekafka&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Spark-0d1b2a?style=flat-square&logo=apachespark&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Cassandra-0d1b2a?style=flat-square&logo=apachecassandra&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Elastic%20Stack-0d1b2a?style=flat-square&logo=elasticstack&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-0d1b2a?style=flat-square&logo=docker&logoColor=white"/>
+      <p><code>Kafka</code> <code>Spark</code> <code>Cassandra</code> <code>Elastic Stack</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/medsalahlamouri/mcp-guard">MCP-Guard</a></h3>
       <p>Security auditing for MCP servers and AI-agent skills: static code analysis, secret detection, dependency vulnerability checks (OSV.dev) and change monitoring, with a risk score and a recommended decision.</p>
-      <img src="https://img.shields.io/badge/Python-0d1b2a?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Model%20Context%20Protocol-0d1b2a?style=flat-square"/>
-      <img src="https://img.shields.io/badge/AI%20Security-0d1b2a?style=flat-square"/>
-      <img src="https://img.shields.io/badge/OSV.dev-0d1b2a?style=flat-square&logo=google&logoColor=white"/>
+      <p><code>Python</code> <code>Model Context Protocol</code> <code>AI Security</code> <code>OSV.dev</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔀 <a href="https://github.com/medsalahlamouri/sdn_project">SDN with VXLAN Overlay & Programmable Firewall</a></h3>
       <p>Containerized SDN architecture: Ryu controller and Open vSwitch nodes managed over OpenFlow 1.3, a VXLAN overlay between nodes and a Python firewall pushing DROP rules through the controller's REST API.</p>
-      <img src="https://img.shields.io/badge/OpenFlow%201.3-0d1b2a?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Open%20vSwitch-0d1b2a?style=flat-square"/>
-      <img src="https://img.shields.io/badge/VXLAN-0d1b2a?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Python-0d1b2a?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-0d1b2a?style=flat-square&logo=docker&logoColor=white"/>
+      <p><code>OpenFlow 1.3</code> <code>Open vSwitch</code> <code>VXLAN</code> <code>Python</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏥 <a href="https://github.com/medsalahlamouri/supabase-local-project">Clinic Pro — Self-Hosted Supabase</a></h3>
       <p>Patient and consultation management app on a fully self-hosted Supabase backend (PostgreSQL, PostgREST, Kong), with the whole environment orchestrated by Docker Compose.</p>
-      <img src="https://img.shields.io/badge/Supabase-0d1b2a?style=flat-square&logo=supabase&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-0d1b2a?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-0d1b2a?style=flat-square&logo=react&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-0d1b2a?style=flat-square&logo=typescript&logoColor=white"/>
+      <p><code>Supabase</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code></p>
     </td>
   </tr>
 </table>
@@ -94,47 +83,30 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
 ## Tech stack
 
 **Networking**<br/>
-<img src="https://img.shields.io/badge/Cisco%20IOS-0d1b2a?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/MPLS%20L3VPN-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OSPF%20%C2%B7%20BGP-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SDN%20%C2%B7%20OpenFlow-0d1b2a?style=for-the-badge"/>
+`Cisco IOS` `Routing` `OSPF` `BGP` `MPLS L3VPN` `VLAN` `SDN` `OpenFlow` `VXLAN`
 
 **Security**<br/>
-<img src="https://img.shields.io/badge/SIEM-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Intrusion%20Detection-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Firewall-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cryptography-0d1b2a?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OPNsense-0d1b2a?style=for-the-badge&logo=opnsense&logoColor=white"/>
+`SIEM` `Intrusion Detection` `Log Analysis` `Firewall` `Cryptography` `OPNsense`
 
 **Systems, Cloud & DevOps**<br/>
-<img src="https://img.shields.io/badge/Linux-0d1b2a?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ubuntu-0d1b2a?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-0d1b2a?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-0d1b2a?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-0d1b2a?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0d1b2a?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-0d1b2a?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,docker,githubactions,azure,aws&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,docker,githubactions,azure,aws&theme=light" alt="Linux, Ubuntu, Bash, Nginx, Docker, GitHub Actions, Azure, AWS"/>
+</picture>
 
 **Data, Big Data & AI**<br/>
-<img src="https://img.shields.io/badge/Apache%20Kafka-0d1b2a?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-0d1b2a?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cassandra-0d1b2a?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
-<img src="https://img.shields.io/badge/Elasticsearch-0d1b2a?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kibana-0d1b2a?style=for-the-badge&logo=kibana&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-0d1b2a?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-0d1b2a?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-0d1b2a?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-0d1b2a?style=for-the-badge"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,cassandra,elasticsearch,mongodb&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=kafka,cassandra,elasticsearch,mongodb&theme=light" alt="Kafka, Cassandra, Elasticsearch, MongoDB"/>
+</picture>
+
+`Apache Spark` `Kibana` `NumPy` `Pandas` `Matplotlib` `Machine Learning` `Data Mining`
 
 **Languages & Development**<br/>
-<img src="https://img.shields.io/badge/Python-0d1b2a?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-0d1b2a?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-0d1b2a?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-0d1b2a?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-0d1b2a?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-0d1b2a?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-0d1b2a?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-0d1b2a?style=for-the-badge&logo=git&logoColor=white"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,c,js,ts,react,django,postgres,supabase,git&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,django,postgres,supabase,git&theme=light" alt="Python, Java, C, JavaScript, TypeScript, React, Django, PostgreSQL, Supabase, Git"/>
+</picture>
 
 <details>
 <summary><b>Keywords</b></summary>
@@ -156,7 +128,7 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=medsalahlamouri&show_icons=true&hide_border=true&bg_color=0d1b2a&title_color=00b4d8&icon_color=00b4d8&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=medsalahlamouri&show_icons=true&hide_border=true&theme=transparent&title_color=00b4d8&icon_color=00b4d8&text_color=8b949e&count_private=true&include_all_commits=true" alt="GitHub stats" height="170"/>
 </p>
 
 ---
