@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b3a5c,100:00b4d8&height=200&section=header&text=Mohamed%20Salah%20Lamouri&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Networks%20%26amp%3B%20Cybersecurity%20%7C%20AI%20Applied%20to%20Security%20%7C%20Cloud&descSize=18&descAlignY=58" alt="Mohamed Salah Lamouri" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b3a5c,100:00b4d8&height=200&section=header&text=Mohamed%20Salah%20Lamouri&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Network%20%26amp%3B%20Cybersecurity%20Specialist%20%E2%80%94%20AI%20Security%20%26amp%3B%20Cloud&descSize=18&descAlignY=58" alt="Mohamed Salah Lamouri" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/medsalahlamouri">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Networks+%26+Cybersecurity+%7C+AI+Applied+to+Security+%7C+Cloud;Building+real-time+security+monitoring+pipelines;Securing+AI+agents+and+MCP+servers" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Network+%26+Cybersecurity+Specialist+%E2%80%94+AI+Security+%26+Cloud;Building+real-time+security+monitoring+pipelines;Securing+AI+agents+and+MCP+servers" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -22,7 +22,7 @@
 
 ```yaml
 name:       Mohamed Salah Lamouri
-title:      Networks & Cybersecurity | AI Applied to Security | Cloud
+title:      Network & Cybersecurity Specialist — AI Security & Cloud
 focus:      [Cybersecurity, AI / Machine Learning, Big Data, Cloud, Networking]
 building:   SIEM pipelines · AI-agent security tools · containerized infrastructures
 languages:  [Arabic (native), English, French, German (basic)]
