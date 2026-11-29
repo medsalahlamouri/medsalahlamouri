@@ -10,13 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamedsalahlamouri"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:medsalah.laamouri@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/></a>
-</p>
-
-<p align="center">
+  <a href="https://www.linkedin.com/in/mohamedsalahlamouri"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat" alt="LinkedIn"/></a>
+  <a href="mailto:medsalah.laamouri@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=flat" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Nabeul%2C%20Tunisia-1e293b?style=flat" alt="Nabeul, Tunisia"/>
   <img src="https://img.shields.io/badge/Open%20to-End--of--Studies%20Internship-00b4d8?style=flat&labelColor=2d333b" alt="Open to an end-of-studies internship"/>
-  &nbsp;<sub>📍 Nabeul, Tunisia</sub>
 </p>
 
 ---
@@ -55,24 +52,24 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
     <td width="50%" valign="top">
       <h3>🛰️ <a href="https://github.com/medsalahlamouri/Real-Time-SIEM-Pipeline">Real-Time SIEM Pipeline</a></h3>
       <p>Real-time intrusion detection: logs collected from a Linux server, streamed through Kafka, analysed by Spark Structured Streaming detection rules, stored in Cassandra and visualised in Kibana.</p>
-      <p><code>Kafka</code> <code>Spark</code> <code>Cassandra</code> <code>Elastic Stack</code> <code>Docker</code></p>
+      <p><img src="https://img.shields.io/badge/Kafka-1e293b?style=flat" alt="Kafka"/> <img src="https://img.shields.io/badge/Spark-1e293b?style=flat" alt="Spark"/> <img src="https://img.shields.io/badge/Cassandra-1e293b?style=flat" alt="Cassandra"/> <img src="https://img.shields.io/badge/Elastic%20Stack-1e293b?style=flat" alt="Elastic Stack"/> <img src="https://img.shields.io/badge/Docker-1e293b?style=flat" alt="Docker"/></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/medsalahlamouri/mcp-guard">MCP-Guard</a></h3>
       <p>Security auditing for MCP servers and AI-agent skills: static code analysis, secret detection, dependency vulnerability checks (OSV.dev) and change monitoring, with a risk score and a recommended decision.</p>
-      <p><code>Python</code> <code>Model Context Protocol</code> <code>AI Security</code> <code>OSV.dev</code></p>
+      <p><img src="https://img.shields.io/badge/Python-1e293b?style=flat" alt="Python"/> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-1e293b?style=flat" alt="Model Context Protocol"/> <img src="https://img.shields.io/badge/AI%20Security-1e293b?style=flat" alt="AI Security"/> <img src="https://img.shields.io/badge/OSV.dev-1e293b?style=flat" alt="OSV.dev"/></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔀 <a href="https://github.com/medsalahlamouri/sdn_project">SDN with VXLAN Overlay & Programmable Firewall</a></h3>
       <p>Containerized SDN architecture: Ryu controller and Open vSwitch nodes managed over OpenFlow 1.3, a VXLAN overlay between nodes and a Python firewall pushing DROP rules through the controller's REST API.</p>
-      <p><code>OpenFlow 1.3</code> <code>Open vSwitch</code> <code>VXLAN</code> <code>Python</code> <code>Docker</code></p>
+      <p><img src="https://img.shields.io/badge/OpenFlow%201.3-1e293b?style=flat" alt="OpenFlow 1.3"/> <img src="https://img.shields.io/badge/Open%20vSwitch-1e293b?style=flat" alt="Open vSwitch"/> <img src="https://img.shields.io/badge/VXLAN-1e293b?style=flat" alt="VXLAN"/> <img src="https://img.shields.io/badge/Python-1e293b?style=flat" alt="Python"/> <img src="https://img.shields.io/badge/Docker-1e293b?style=flat" alt="Docker"/></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏥 <a href="https://github.com/medsalahlamouri/supabase-local-project">Clinic Pro — Self-Hosted Supabase</a></h3>
       <p>Patient and consultation management app on a fully self-hosted Supabase backend (PostgreSQL, PostgREST, Kong), with the whole environment orchestrated by Docker Compose.</p>
-      <p><code>Supabase</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code></p>
+      <p><img src="https://img.shields.io/badge/Supabase-1e293b?style=flat" alt="Supabase"/> <img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/React-1e293b?style=flat" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-1e293b?style=flat" alt="TypeScript"/></p>
     </td>
   </tr>
 </table>
@@ -82,46 +79,17 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
 
 ## Tech stack
 
-**Networking**<br/>
-`Cisco IOS` `Routing` `OSPF` `BGP` `MPLS L3VPN` `VLAN` `SDN` `OpenFlow` `VXLAN`
-
-**Security**<br/>
-`SIEM` `Intrusion Detection` `Log Analysis` `Firewall` `Cryptography` `OPNsense`
-
-**Systems, Cloud & DevOps**<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,docker,githubactions,azure,aws&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,docker,githubactions,azure,aws&theme=light" alt="Linux, Ubuntu, Bash, Nginx, Docker, GitHub Actions, Azure, AWS"/>
-</picture>
-
-**Data, Big Data & AI**<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,cassandra,elasticsearch,mongodb&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=kafka,cassandra,elasticsearch,mongodb&theme=light" alt="Kafka, Cassandra, Elasticsearch, MongoDB"/>
-</picture>
-
-`Apache Spark` `Kibana` `NumPy` `Pandas` `Matplotlib` `Machine Learning` `Data Mining`
-
-**Languages & Development**<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,c,js,ts,react,django,postgres,supabase,git&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,django,postgres,supabase,git&theme=light" alt="Python, Java, C, JavaScript, TypeScript, React, Django, PostgreSQL, Supabase, Git"/>
-</picture>
-
-<details>
-<summary><b>Keywords</b></summary>
-<br/>
-
-| Domain | Keywords |
+| Domain | Skills |
 |---|---|
-| Security | SIEM · Intrusion detection · Log analysis · Detection rules · Firewall · Network isolation · Cryptography · Secret detection · Dependency vulnerability scanning · AI-agent / MCP security |
-| Data & AI | Machine Learning · Data mining · Big data · Stream processing · NoSQL · Replication & sharding · Data visualisation |
-| Cloud & DevOps | Docker · Docker Compose · Containerization · CI/CD · GitHub Actions · Azure · AWS · Self-hosted backends |
-| Systems | Linux administration · DHCP · DNS · Web · FTP · SNMP · SSH · Nginx · WSL · Bash scripting |
-| Networking | LAN/WAN · OSI · IPv4/IPv6 · VLAN · VTP · EtherChannel · Inter-VLAN routing · OSPF · LDP · MP-BGP · Route Reflector · MPLS L3VPN · VRF (RD/RT) · SDN · OpenFlow · VXLAN |
-| Methods | UML · Project management · Team leadership · Technical documentation |
+| **Security** | <img src="https://img.shields.io/badge/SIEM-1e293b?style=flat" alt="SIEM"/> <img src="https://img.shields.io/badge/Intrusion%20Detection-1e293b?style=flat" alt="Intrusion Detection"/> <img src="https://img.shields.io/badge/Log%20Analysis-1e293b?style=flat" alt="Log Analysis"/> <img src="https://img.shields.io/badge/Detection%20Rules-1e293b?style=flat" alt="Detection Rules"/> <img src="https://img.shields.io/badge/Firewall-1e293b?style=flat" alt="Firewall"/> <img src="https://img.shields.io/badge/OPNsense-1e293b?style=flat" alt="OPNsense"/> <img src="https://img.shields.io/badge/Cryptography-1e293b?style=flat" alt="Cryptography"/> <img src="https://img.shields.io/badge/Network%20Isolation-1e293b?style=flat" alt="Network Isolation"/> <img src="https://img.shields.io/badge/Secret%20Detection-1e293b?style=flat" alt="Secret Detection"/> <img src="https://img.shields.io/badge/Vulnerability%20Scanning-1e293b?style=flat" alt="Vulnerability Scanning"/> <img src="https://img.shields.io/badge/AI--Agent%20%2F%20MCP%20Security-1e293b?style=flat" alt="AI-Agent / MCP Security"/> |
+| **AI & Machine Learning** | <img src="https://img.shields.io/badge/Machine%20Learning-1e293b?style=flat" alt="Machine Learning"/> <img src="https://img.shields.io/badge/Data%20Mining-1e293b?style=flat" alt="Data Mining"/> <img src="https://img.shields.io/badge/NumPy-1e293b?style=flat" alt="NumPy"/> <img src="https://img.shields.io/badge/Pandas-1e293b?style=flat" alt="Pandas"/> <img src="https://img.shields.io/badge/Matplotlib-1e293b?style=flat" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Data%20Visualization-1e293b?style=flat" alt="Data Visualization"/> |
+| **Big Data** | <img src="https://img.shields.io/badge/Apache%20Kafka-1e293b?style=flat" alt="Apache Kafka"/> <img src="https://img.shields.io/badge/Apache%20Spark-1e293b?style=flat" alt="Apache Spark"/> <img src="https://img.shields.io/badge/Structured%20Streaming-1e293b?style=flat" alt="Structured Streaming"/> <img src="https://img.shields.io/badge/Cassandra-1e293b?style=flat" alt="Cassandra"/> <img src="https://img.shields.io/badge/Elasticsearch-1e293b?style=flat" alt="Elasticsearch"/> <img src="https://img.shields.io/badge/Logstash-1e293b?style=flat" alt="Logstash"/> <img src="https://img.shields.io/badge/Kibana-1e293b?style=flat" alt="Kibana"/> <img src="https://img.shields.io/badge/Filebeat-1e293b?style=flat" alt="Filebeat"/> <img src="https://img.shields.io/badge/MongoDB-1e293b?style=flat" alt="MongoDB"/> <img src="https://img.shields.io/badge/Replication%20%26%20Sharding-1e293b?style=flat" alt="Replication & Sharding"/> |
+| **Cloud & DevOps** | <img src="https://img.shields.io/badge/Docker-1e293b?style=flat" alt="Docker"/> <img src="https://img.shields.io/badge/Docker%20Compose-1e293b?style=flat" alt="Docker Compose"/> <img src="https://img.shields.io/badge/CI%2FCD-1e293b?style=flat" alt="CI/CD"/> <img src="https://img.shields.io/badge/GitHub%20Actions-1e293b?style=flat" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Azure-1e293b?style=flat" alt="Azure"/> <img src="https://img.shields.io/badge/AWS-1e293b?style=flat" alt="AWS"/> <img src="https://img.shields.io/badge/Supabase-1e293b?style=flat" alt="Supabase"/> |
+| **Systems** | <img src="https://img.shields.io/badge/Linux-1e293b?style=flat" alt="Linux"/> <img src="https://img.shields.io/badge/Ubuntu-1e293b?style=flat" alt="Ubuntu"/> <img src="https://img.shields.io/badge/Bash-1e293b?style=flat" alt="Bash"/> <img src="https://img.shields.io/badge/SSH-1e293b?style=flat" alt="SSH"/> <img src="https://img.shields.io/badge/Nginx-1e293b?style=flat" alt="Nginx"/> <img src="https://img.shields.io/badge/DNS-1e293b?style=flat" alt="DNS"/> <img src="https://img.shields.io/badge/DHCP-1e293b?style=flat" alt="DHCP"/> <img src="https://img.shields.io/badge/FTP-1e293b?style=flat" alt="FTP"/> <img src="https://img.shields.io/badge/SNMP-1e293b?style=flat" alt="SNMP"/> <img src="https://img.shields.io/badge/WSL-1e293b?style=flat" alt="WSL"/> |
+| **Networking** | <img src="https://img.shields.io/badge/Cisco%20IOS-1e293b?style=flat" alt="Cisco IOS"/> <img src="https://img.shields.io/badge/LAN%20%2F%20WAN-1e293b?style=flat" alt="LAN / WAN"/> <img src="https://img.shields.io/badge/VLAN-1e293b?style=flat" alt="VLAN"/> <img src="https://img.shields.io/badge/OSPF-1e293b?style=flat" alt="OSPF"/> <img src="https://img.shields.io/badge/BGP-1e293b?style=flat" alt="BGP"/> <img src="https://img.shields.io/badge/MPLS%20L3VPN-1e293b?style=flat" alt="MPLS L3VPN"/> <img src="https://img.shields.io/badge/VRF-1e293b?style=flat" alt="VRF"/> <img src="https://img.shields.io/badge/SDN-1e293b?style=flat" alt="SDN"/> <img src="https://img.shields.io/badge/OpenFlow-1e293b?style=flat" alt="OpenFlow"/> <img src="https://img.shields.io/badge/VXLAN-1e293b?style=flat" alt="VXLAN"/> |
+| **Languages & Development** | <img src="https://img.shields.io/badge/Python-1e293b?style=flat" alt="Python"/> <img src="https://img.shields.io/badge/SQL-1e293b?style=flat" alt="SQL"/> <img src="https://img.shields.io/badge/Java-1e293b?style=flat" alt="Java"/> <img src="https://img.shields.io/badge/C-1e293b?style=flat" alt="C"/> <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-1e293b?style=flat" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-1e293b?style=flat" alt="React"/> <img src="https://img.shields.io/badge/Django-1e293b?style=flat" alt="Django"/> <img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Git-1e293b?style=flat" alt="Git"/> |
+| **Methods** | <img src="https://img.shields.io/badge/UML-1e293b?style=flat" alt="UML"/> <img src="https://img.shields.io/badge/Project%20Management-1e293b?style=flat" alt="Project Management"/> <img src="https://img.shields.io/badge/Team%20Leadership-1e293b?style=flat" alt="Team Leadership"/> <img src="https://img.shields.io/badge/Technical%20Documentation-1e293b?style=flat" alt="Technical Documentation"/> |
 
-</details>
 
 ---
 
