@@ -93,16 +93,18 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
 
 ## Tech stack
 
-**Data, Big Data & AI**<br/>
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
-<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+**Networking**<br/>
+<img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/MPLS%20L3VPN-1b3a5c?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OSPF%20%C2%B7%20BGP-1b3a5c?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SDN%20%C2%B7%20OpenFlow-1b3a5c?style=for-the-badge"/>
+
+**Security**<br/>
+<img src="https://img.shields.io/badge/SIEM-00b4d8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Intrusion%20Detection-00b4d8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Firewall-1b3a5c?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cryptography-1b3a5c?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge&logo=opnsense&logoColor=white"/>
 
 **Systems, Cloud & DevOps**<br/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
@@ -113,13 +115,16 @@ I build projects where **security**, **data**, **AI** and **infrastructure** mee
 <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
 
-**Security & Networking**<br/>
-<img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge&logo=opnsense&logoColor=white"/>
-<img src="https://img.shields.io/badge/SIEM%20%C2%B7%20IDS-00b4d8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/MPLS%20L3VPN-1b3a5c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OSPF%20%C2%B7%20BGP-1b3a5c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SDN%20%C2%B7%20OpenFlow-1b3a5c?style=for-the-badge"/>
+**Data, Big Data & AI**<br/>
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 
 **Languages & Development**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
