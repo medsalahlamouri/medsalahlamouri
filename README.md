@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b3a5c,100:00b4d8&height=200&section=header&text=Mohamed%20Salah%20Lamouri&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Cybersecurity%20%C2%B7%20AI%20%C2%B7%20Big%20Data%20%C2%B7%20Cloud%20%C2%B7%20Networking&descSize=18&descAlignY=58" alt="Mohamed Salah Lamouri" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b3a5c,100:00b4d8&height=200&section=header&text=Mohamed%20Salah%20Lamouri&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Networks%20%26amp%3B%20Cybersecurity%20%7C%20AI%20Applied%20to%20Security%20%7C%20Cloud&descSize=18&descAlignY=58" alt="Mohamed Salah Lamouri" width="100%"/>
 </p>
 
 <p align="center">
